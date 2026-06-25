@@ -1,0 +1,112 @@
+[
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "9876543210",
+      "age": 28,
+      "city": "Chennai",
+      "department": "IT",
+      "salary": 50000,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "9876543211",
+      "age": 32,
+      "city": "Bangalore",
+      "department": "HR",
+      "salary": 55000,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Robert Johnson",
+      "email": "robert@example.com",
+      "phone": "9876543212",
+      "age": 26,
+      "city": "Hyderabad",
+      "department": "Finance",
+      "salary": 60000,
+      "active": false
+    },
+    {
+      "id": 4,
+      "name": "Emily Davis",
+      "email": "emily@example.com",
+      "phone": "9876543213",
+      "age": 29,
+      "city": "Mumbai",
+      "department": "Marketing",
+      "salary": 65000,
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Michael Brown",
+      "email": "michael@example.com",
+      "phone": "9876543214",
+      "age": 35,
+      "city": "Delhi",
+      "department": "IT",
+      "salary": 70000,
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "Sophia Wilson",
+      "email": "sophia@example.com",
+      "phone": "9876543215",
+      "age": 24,
+      "city": "Pune",
+      "department": "Support",
+      "salary": 45000,
+      "active": true
+    },
+    {
+      "id": 7,
+      "name": "Daniel Taylor",
+      "email": "daniel@example.com",
+      "phone": "9876543216",
+      "age": 31,
+      "city": "Kochi",
+      "department": "Sales",
+      "salary": 58000,
+      "active": false
+    },
+    {
+      "id": 8,
+      "name": "Olivia Anderson",
+      "email": "olivia@example.com",
+      "phone": "9876543217",
+      "age": 27,
+      "city": "Coimbatore",
+      "department": "IT",
+      "salary": 62000,
+      "active": true
+    },
+    {
+      "id": 9,
+      "name": "William Thomas",
+      "email": "william@example.com",
+      "phone": "9876543218",
+      "age": 38,
+      "city": "Madurai",
+      "department": "Management",
+      "salary": 90000,
+      "active": true
+    },
+    {
+      "id": 10,
+      "name": "Emma Martinez",
+      "email": "emma@example.com",
+      "phone": "9876543219",
+      "age": 30,
+      "city": "Trichy",
+      "department": "Operations",
+      "salary": 68000,
+      "active": true
+    }
+  ]
