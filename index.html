@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Socket.IO Test</title>
+</head>
+
+<body>
+
+    <h1>Welcome</h1>
+
+    <input
+        type="text"
+        id="inputField"
+        placeholder="Enter something..."
+    >
+
+    <button id="submitBtn">
+        Submit
+    </button>
+
+    <div id="response"></div><br><br>
+<label for="name">name :</label>
+<input type="text" id="name" name="name"><br><br>
+<label for="password">password :</label>
+<input type="text" id="password" name="password"><br><br>
+<button id="registerBtn">Register</button>
+<br><br>
+<button id="loginBtn">Login</button>
+  
+    <script src="https://cdn.socket.io/4.8.3/socket.io.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./client.js"></script>
+
+</body>
+
+</html>
